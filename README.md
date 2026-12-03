@@ -106,14 +106,19 @@ Explore my personal portfolio website to learn more about me, my technical skill
   <a href="https://shivamkumar280.github.io/portfolio/"></a>
 </p>
 
+
 ## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShivamKumar280&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics card">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamKumar280&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ShivamKumar280&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics card">
+  
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShivamKumar280&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+  
   <br>
+  
   <img src="https://streak-stats.demolab.com/?user=ShivamKumar280&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 </div>
+
 
 ## Education
 
