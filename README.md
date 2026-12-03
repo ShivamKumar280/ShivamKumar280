@@ -69,9 +69,9 @@ I'm a B.Tech Computer Science and Engineering student passionate about programmi
 - Object-Oriented Programming
 - Problem Solving
 
-## Featured Project
+## 🚀 Featured Projects
 
-### [Travel & Tourism Management System](https://github.com/ShivamKumar280/TravelTourismManagementSystem)
+### ✈️Travel & Tourism Management System
 
 A Java-based travel booking management system with customer and admin functionality.
 
@@ -91,6 +91,26 @@ A Java-based travel booking management system with customer and admin functional
 **Status:** In progress
 
 [![View repository](https://img.shields.io/badge/View_Project_Repository-181717?style=for-the-badge&logo=github)](https://github.com/ShivamKumar280/TravelTourismManagementSystem)
+
+· [🌐 Live Demo](#)
+
+[💻 View Source Code](https://github.com/ShivamKumar280/TravelTourismManagementSystem)
+
+
+### 🎮 Guess The Number Game
+An interactive number guessing game built using **HTML, CSS, and JavaScript**, inspired by LeetCode 374 – Guess Number Higher or Lower.
+
+- 🎯 Guess the secret number between 1 and 100.
+- 💡 Get hints to guess higher or lower.
+- 🏆 Unlock a special Gold Jackpot reward for guessing correctly on your first attempt.
+- 🎉 Enjoy an animated 3D-style congratulation character.
+- 📱 Responsive design for desktop and mobile.
+
+**Tech Stack:** HTML | CSS | JavaScript
+
+🔗 [View Live Demo](https://ShivamKumar280.github.io/guess-the-number-game/)
+
+💻 [View Source Code](https://github.com/ShivamKumar280/guess-the-number-game)
 
 ## 🌐 My Portfolio
 
